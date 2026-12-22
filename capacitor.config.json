@@ -1,0 +1,7 @@
+{
+  "appId": "com.docsapp.mobile",
+  "appName": "Docs",
+  "webDir": "www",
+  "backgroundColor": "#0b0d1c",
+  "android": { "adjustMarginsForEdgeToEdge": "force", "allowMixedContent": false }
+}
